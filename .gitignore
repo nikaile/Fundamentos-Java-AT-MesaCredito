@@ -1,0 +1,18 @@
+# Build e bytecode
+target/
+*.class
+*.jar
+
+# Arquivos gerados em tempo de execução
+carteira_dossies.json
+historico_operacoes.txt
+
+# Configurações locais de IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs e arquivos do sistema operacional
+*.log
+.DS_Store
+Thumbs.db
